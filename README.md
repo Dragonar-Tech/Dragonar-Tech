@@ -77,22 +77,4 @@ I'm a fourth-year Computer Science Engineering student at **VIT Bhopal Universit
 
 </div>
 
----
 
-### 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Dragonar-Tech&theme=tokyo-night&hide_border=true" width="100%" />
-
-</div>
-
----
-
-<div align="center">
-
-### Thanks for visiting! 👋
-
-![Profile Views](https://komarev.com/ghpvc/?username=Dragonar-Tech&color=blueviolet&style=flat-square)
-
-</div>
