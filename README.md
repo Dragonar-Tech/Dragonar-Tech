@@ -26,7 +26,7 @@ I'm a fourth-year Computer Science Engineering student at **VIT Bhopal Universit
   <a href="https://github.com/Dragonar-Tech">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://leetcode.com/u/Aryan_Khandelwal_2006/">
+  <a href="https://leetcode.com/u/Dragonar-Tech/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
   <a href="https://codeforces.com/profile/aryank20076">
